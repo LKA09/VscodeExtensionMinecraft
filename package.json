@@ -1,0 +1,89 @@
+{
+  "name": "minecraft-paper-dev-legacy",
+  "displayName": "Minecraft Paper Dev Legacy",
+  "description": "Create, build and debug Java 17 Paper 1.19 plugins in VS Code.",
+  "version": "0.1.0",
+  "publisher": "localdev",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.76.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "minecraft",
+    "paper",
+    "java",
+    "gradle"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onView:minecraftPaperDevLegacy.panel",
+    "onCommand:minecraftPaperDevLegacy.create",
+    "onCommand:minecraftPaperDevLegacy.build",
+    "onCommand:minecraftPaperDevLegacy.run",
+    "onCommand:minecraftPaperDevLegacy.debug",
+    "onCommand:minecraftPaperDevLegacy.eula",
+    "onCommand:minecraftPaperDevLegacy.output"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "minecraftPaperDevLegacy.create",
+        "title": "Minecraft Legacy: Create Paper Plugin",
+        "icon": "$(new-folder)"
+      },
+      {
+        "command": "minecraftPaperDevLegacy.build",
+        "title": "Minecraft Legacy: Build Plugin JAR",
+        "icon": "$(package)"
+      },
+      {
+        "command": "minecraftPaperDevLegacy.run",
+        "title": "Minecraft Legacy: Run Test Server",
+        "icon": "$(play)"
+      },
+      {
+        "command": "minecraftPaperDevLegacy.debug",
+        "title": "Minecraft Legacy: Debug Plugin",
+        "icon": "$(debug-alt)"
+      },
+      {
+        "command": "minecraftPaperDevLegacy.eula",
+        "title": "Minecraft Legacy: Review Server EULA",
+        "icon": "$(law)"
+      },
+      {
+        "command": "minecraftPaperDevLegacy.output",
+        "title": "Minecraft Legacy: Open JAR Output Folder",
+        "icon": "$(folder-opened)"
+      }
+    ],
+    "views": {
+      "explorer": [
+        {
+          "id": "minecraftPaperDevLegacy.panel",
+          "name": "Minecraft Paper Dev Legacy"
+        }
+      ]
+    },
+    "menus": {
+      "view/title": [
+        {
+          "command": "minecraftPaperDevLegacy.create",
+          "when": "view == minecraftPaperDevLegacy.panel",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test project.test.js",
+    "package": "python package_vsix.py minecraft-paper-dev-legacy-0.1.0.vsix"
+  }
+}

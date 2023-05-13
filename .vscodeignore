@@ -1,0 +1,7 @@
+project.test.js
+package_vsix.py
+.gitignore
+.gitattributes
+.vscode/**
+**/*.vsix
+**/__pycache__/**

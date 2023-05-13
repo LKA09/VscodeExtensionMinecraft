@@ -1,0 +1,8 @@
+* text=auto
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+template/gradlew text eol=lf
+template/gradlew.bat text eol=crlf
+*.jar binary
